@@ -1,0 +1,13 @@
+PWD
+LIST
+CWD task1_variant18
+PWD
+NLST
+RETR README.md
+CDUP
+CWD task2_variant18/data
+LIST
+RETR people.csv
+CDUP
+RETR spo_task2_v18_pipeline.src
+QUIT
